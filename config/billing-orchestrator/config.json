@@ -1,0 +1,10 @@
+{
+  "application_name": "billing-orchestrator",
+  "port": "8080",
+  "database_url": "user:password@tcp(localhost:3306)/billing?parseTime=true",
+  "kafka": {
+    "brokers": ["localhost:9092"],
+    "group_id": "billing-orchestrator-group",
+    "default_topic": "billing-events"
+  }
+}
